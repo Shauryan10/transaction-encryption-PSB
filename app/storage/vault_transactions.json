@@ -1,0 +1,64 @@
+[
+    {
+        "transaction_id": "d967ff7c-2d0f-43a3-bd52-55790509369b",
+        "created_at": "2026-05-26T20:55:48.550129",
+        "risk_level": "high",
+        "storage_type": "vault",
+        "encrypted_transaction": {
+            "sender_account": "gAAAAABqFbt8V9jWb21WmtpK8gqvFVy7SfFi92mPhCFARwYEjJLXskJ4ZHicsrL0pIjulW6KuqjA9CFg8qSu0BlUHY0d-vnEtQKlRrzJOTqC0R9FIAI-MQk-03-krvMkV2XIH76LyE9NRij3GOB66rmqvEYZWkmrZIMGgdui4K2sszvNd2rIf4IFgIOIdFHyMwTanz1hnQcNG7PUyQMwaFKXDo14qU7eqQ==",
+            "receiver_account": "gAAAAABqFbt8pI-udK88-b0WC-lRivnRLMhW7mL6a7CFGfQ81hUjJtDKFambpquuEIh5JWo86cws0QliDQe46_j1X3oWP97SY3bBdt7E1_pE0qcAroBEwD7eWiDpMHpnvHNQduqVPV-BA9oz46mi108zuZZDOjUFnluvfB6WrU5OvIibwXVMkcS-5ovCNUSmuSwCyPkCAg9mcb0kzwmoSpEr3Y5Se0FQuA==",
+            "amount": "gAAAAABqFbt8A2a2Q1zOzJt8jb2be6COV1u33FvSzma7jXjM3c5iZeSSgXiW96vOBq6GMwzzpQTFoJz6OjMHaAFsQgD4aWvJozOJgi5dC_IirKCyVujcKV58MjJ8mTx1fzC1Dly2bH2tnqOgH8lPVpdkZ7wOyUU4RaTCZArOHRoTb6uvetX7UTOIFmwaB1ecx0KoHxNPi2bpexPNPP4ALy4VGAVYKBjl1A==",
+            "description": "gAAAAABqFbt8qDSgE_jE2LT-DA_4-Zbf4OYJIV7s4Zdk3VoAPPrQ0pvZWb96_htMk7EPspd6bzBmiCjdjYeodRz7WfkyWSeJPy1tOqESxyW41PD1HQOPqD3i72S9skCnDe_XJeGyYtlm7x0EmEKcUhjunTsxIuRwTtWYW9lryVwHc8kRm7dJGBBNtW8nAgR4PB7qq7nCypQRkNa8utImhtQObjV4UZqK6SUVBFJZt7xkq1L2qVBcDNY="
+        },
+        "integrity_hash": "89beade7e3eeb5de4528d2a02b8f595839452bed8ec25d4b16cfab2dfdd35a51",
+        "pin_hash": "fe2592b42a727e977f055947385b709cc82b16b9a87f88c6abf3900d65d0cdc3"
+    },
+    {
+        "transaction_id": "42091523-b49d-4c52-8679-fe07d44082a6",
+        "created_at": "2026-05-26T21:00:05.565939",
+        "risk_level": "high",
+        "storage_type": "vault",
+        "encrypted_transaction": {
+            "sender_account": "gAAAAABqFbx90CyvbfuV7jLmpb6SPszj3YBQNI8Uk5f1ZaaKJF_G7azd6j6ZEPFOYmSjeDn46GDfruAThaMlfKC20X0B-B17SCKdzUtJatga9QTo15cCm5_uO17JxUkLgQJJH9TMaYGZZdqla-yrBYgfB4GhuCco2Nk91xEy7t0CNKxBAoIajMIc9Fm7ZL0EbPPBdHYNKTuaT326Cc3dPztgeIk6LAf6dg==",
+            "receiver_account": "gAAAAABqFbx97lSVvJsmeb39raOp7f3KFff9XoSE4N81trlgBLcctPEH8Jm-RgIbGl1JkyURS-YDvJdEQSw_ZKEzfIMIW3A-4lQWP6_wtgjuCboQREldIYkiSTqvbN6nOv2-iPv4brlaH8DxlDNORWvEDz_Ec6eUkJFZBSkl78fLxCHBIPNZXW7BifHIe62LJnwTS5Ij1mmmB708vdWlV4BhxSS-it1MNw==",
+            "amount": "gAAAAABAFbx9TSbFB9igLpk-14WGbZXrPA8MaYq_2W20jCT-lzTSevW7yVRCmfF0KeDRtyore61qJpEElF2nkUPHVbBrSshGQVZB9EoCHDE3kMkuRSM8pbcHJKEFsKvQKl39PCX9JDBVfR_046R01Ni-aYxg_LyrY5VFklosI_PQpEE1c3GhUMdfCfCSxenwItibdM314ShQKFDiepH20K50nfJ-urmbBw==",
+            "description": "gAAAAABqFbx9d067jpe7WAyU47EJVZ2AxTVvBZ2ytpvGCfkjbTHiABdkuSPDvRytTM7V95qpkgwhb41_IU4jrSuCDsEEeN776KGdtwfxhlpN9S__7Gd5kOcbCXIy32Nft5RSNVepASHcAv7dQ7EdMRH0CCe8W6S-ASZ2iO_5J5O2z8es7M1YK0J76QrJ-jige8EntpIzQpzMowHaudHBZn0sA87OPMUaVx-w1JNnCl34U_2dJF9kGWg="
+        },
+        "integrity_hash": "4d6e7f50deb1a972dcf4e6505ed0e09af03a8a60fc8d79a6bd11ebbace92642b",
+        "pin_hash": "fe2592b42a727e977f055947385b709cc82b16b9a87f88c6abf3900d65d0cdc3"
+    },
+    {
+        "transaction_id": "d7a795c3-7f33-4d37-a28e-5d463f42be57",
+        "created_at": "2026-05-26T21:11:21.152618",
+        "risk_level": "high",
+        "security_limit": 30000,
+        "storage_type": "vault",
+        "failed_attempts": 3,
+        "locked": true,
+        "encrypted_transaction": {
+            "sender_account": "gAAAAABqFb8hc5cTSkivdQioSORJUFxWZ4VMRnf1AIvAKCGvQ7Z0jffIKMiiLp1Bonk9TCmoLes3TWe9WmXSBDm_AWmD9CFJibD0DDKmfIQdqC0UCUQHHWHrr7ae8Ow-behBU7UkLDObpEBsDRsLe1wUg3wRKeNP1FcEJzJY8nv8i6j57wqlAtifZYiOBZkKf8-V7u74ILmf0I_d2PMFghQFmzeisJzXQg==",
+            "receiver_account": "gAAAAABqFb8h2IVrXm2m-cnx-MmdY8p3rxpqp8kYFkDgVUhee34LdMBAt_odk9upR71m6ZwMxfd5QHU6vVqej3LVRvWAkWK-Lw4ykkskm9FRvG11xm_vQ3a-ZFvYqJDY2xE9Hw8Qb_54tMu-C_cSLNn16o0plIOyccwa6TzVv-8yGThrsihAYPShRwMTXEfpCJyldBMnkp17Ad6cj9SiKAcze_21LCKebA==",
+            "amount": "gAAAAABqFb8hHoYyIuxYRveh9WsvSlvquAOLD853icrwFKXLcpaW-7Jz5onP-LIU4fchpqOZna2JJ94T7hEqpBgw0uBcaC5nXP2GRSqNknW2fN2L8k0uP1Fi4fbRyxpSsZfUAojjve6LbCK6MjndcjatOibhOd8vGYVB-TAEfAJqr5IXkgZv6P6-A5gu8On96UKcN9zAqKx70h9xfRWq9S_6Gg2aH5vGXQ==",
+            "description": "gAAAAABqFb8h1AGI1JH8kcj1yoMUytvg3R1997Ss2VSkoufIpIhFfGXzP_pb2ViKnZjt4IJBgkhKV3zwRU1dh0mNBJ97RqtoDjl2XGZg7SXCd_p-6yGxO_oS4KkN5gOJsr7xwQg7iTdGinESby9QOL36doMxkPzKEeqTXJiMan0dP9ppdhvJeXAQAyjVKiZma66nO4g97NBl-Hw2tZTJbL0KCBNR2K1V3EXzT0Ay13fMAWD3NPoPX1A="
+        },
+        "integrity_hash": "45c949695eb6ff16ff5a067b6da2326c2877f7fcd7412fb0fd4c22d08e5924a9",
+        "pin_hash": "fe2592b42a727e977f055947385b709cc82b16b9a87f88c6abf3900d65d0cdc3"
+    },
+    {
+        "transaction_id": "90fdba31-656c-4842-ba42-1e5330c0a5c8",
+        "created_at": "2026-05-26T21:30:57.482065",
+        "risk_level": "high",
+        "security_limit": "default",
+        "storage_type": "vault",
+        "failed_attempts": 0,
+        "locked": false,
+        "encrypted_transaction": {
+            "sender_account": "gAAAAABqFcO5-ZZEFb_fSb-EaTV-AfZm0nhdo5fenWy-Ax87T3CIixqSVNN2tpbPU2s0n81NgQ4Jlrocrek8qN1MyQ-5H7DpgIMr-uwSgIIf9ZoeyEg3BRS5qltRl7g3V3-xB5sMt30LU2Fx6vrm8o-hcacNMKGoAV3644zCHKCucCDp42WZvN4UJMiEqaECYBsXKmhNPPdIrdYMhauKbzGttfgkw4-8cQ==",
+            "receiver_account": "gAAAAABqFcO5h2vl1eTC5MmilWX6hMJDKolBo5eqYGjFWXdluAJmENOHPSSoim6njeJfb0bVPovqCJTGpBHRqhd1swctgExfTtGbLzt1IMfAN5Zw2dEyQS7NXOglPHQFBtG3L1fnXfXeNVNn4svwfVojMfoEGqP6AIZsbNtsGIBkq8hL1Zf7biEeNkORNpnh7QxxtNnxmvFlSpV9t4lulqa52_9kDHACVg==",
+            "amount": "gAAAAABqFcO5JYVAiun8JL9cAdLktywDuWWKeCxQlziu9U7I9VggZfv9dVvMTAs4Fo0d9-tOogwMvFpHPbnGy5fhOg6TBGLLMMnyY7azj1KetsyuMQzk7nPqi-LH511OFKw40vmRbnOZZw2I5tKNhS5nh_C91FEN2a7HdVuQa28ranuTs42SIGoUBpvMWQtFqLYVVkg9k-9EsFv3qf_dUcMaHdrcx7_NGw==",
+            "description": "gAAAAABqFcO5xE_4HC6BI1kfuvr5WTsxaMR5h4PvM7aDXKbjnQHNF-XM1qYMH7hd1imN_yym2qKyCek4tOcmuuN1QvYLsG4sVMySoNZxrqdc59Lws3Wt9dVHQr74jbuOnz4VUs0vfI0WYc99dAjqn1o8WdhCNGyWKGgNeG6_uDbxkRhJswr1mVvOJ0FRPtvMUKUmZHMWx15kNdKpqpfwJM_PTOROH8i9QA=="
+        },
+        "integrity_hash": "8a6c27b461a117a98dfb621b69e903e58c7e77f9b809d64ff4171f4d23cd6cd6",
+        "pin_hash": "fe2592b42a727e977f055947385b709cc82b16b9a87f88c6abf3900d65d0cdc3"
+    }
+]
